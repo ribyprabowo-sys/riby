@@ -1,1 +1,2 @@
 Aplikasi Bisnis Sederhana 
+Proyek ini digunakan untuk mengelola data bisnis 
